@@ -1,0 +1,27 @@
+{
+  "version": "0.1.0-beta.1",
+  "skill": {
+    "SKILL.md": "f1f59b4d9c4529c65e1cc6d9d03f76dc514df95a14d650337127b0115df78c9d",
+    "agents/openai.yaml": "65f317d9dde9ebe1fa5806a7106348cb056006a60220d8853d8169e0444111df",
+    "references/art-direction.md": "f9bd3b329c4ed10bc88a2acc37fcaa887846fb8fabf66997ab2c0ce2d9e1dd5f",
+    "references/curves.md": "c274c68a32852092f5975f2903d65e7bcb1b5b9574fdd457dd8f28b6810f55fe",
+    "references/decisions.md": "6e1e9ad97d2d013068c49f73f422a7608e647d123f56f8127a513d7bdf7b10df",
+    "references/form-lab.md": "bd0f32d06aa5561bc4724b65bdd05a3f58e0569ba6fc172583cca4211ed53b71",
+    "references/geometry.md": "c5adf07d0bd50d6e4681d36e9a63abe51ae47eeb4a4e6660ac6187cd7e5840b7",
+    "references/judgment.md": "11a0144e61b411004562eb4b7282bc2a3b758aad4e7534d5d386666d20aa83d2",
+    "scripts/compare.cjs": "4b40be2aa81ddffe991526251211309aa6051f3347e13453f595d91de2bc9c40",
+    "scripts/concept.cjs": "17464784ccf90069e8074708b0e071462ea8ab0f2f2230fd471f1362e96f4ef1",
+    "scripts/curves.cjs": "da50731f82bec573bf462aab28664ed37c303f163eb1ea45d9eb2e1ae679a05c",
+    "scripts/draw.cjs": "45dc1f31c298c6193aa0a07251a57079c0adc767309fe3efa5f847acd9cbcf94",
+    "scripts/jury.cjs": "1cb7c1427f0c397bee3beab8a78299ec08236311834dbb5ec53ae7c890c8308b",
+    "scripts/modules.cjs": "432e27530ca0e455c9442a5be4577a339aa5f0d32fdbe341c6a15503dfebf728",
+    "scripts/output.cjs": "7520832515348a5869f24c0a6b108366ac75836f477a294a574130354becaf3d",
+    "scripts/plate.cjs": "d9f23b6aa70968e46ebea175b057956b7f6b81a60c2142a0598db8bdbe34c045",
+    "scripts/proof.cjs": "086d709bef5448c2d8577b2857ac655dd65c73cef6ed8e8dcf9d90fe5cd48c71",
+    "scripts/render.cjs": "bb7b0c8dae0f84d6d1b1030bca5da43eb0913a786eb8162ae4bd2c8d4724a1ca",
+    "scripts/review.cjs": "1f84bce56c382b441b21ddd03ba3f59d930035c0f13460a2d1b777d33ee5a580",
+    "scripts/silhouette.cjs": "eac90a5d06067a22382df60b2b779a66f69868c10ef0170ccdf8d8c02772c041",
+    "scripts/sketch.cjs": "5e65e864ebab798cdf1e5c6a126a758f45c64303501728d252b1ff6ab6634df5",
+    "scripts/structure.cjs": "5a9b3359b81e0a5d53b84550e409f7421634cf0cbdb09dc60e2124e317f602e1"
+  }
+}

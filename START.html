@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Logo Design · Codex 安装与使用指南</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#182b27;--green:#006451;--muted:#50615b;--paper:#faf9f4;--line:#d4dbd3;--mint:#e5f2e9}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;overflow-wrap:anywhere}
+main,header,footer{width:min(860px,90%);margin:auto}
+header,footer,nav,.cap{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+header{padding:26px 0;border-bottom:2px solid var(--ink)}
+header strong{font-size:21px;letter-spacing:-.6px}header small{font:600 13px monospace;background:var(--ink);color:white;padding:4px 9px;border-radius:4px}
+nav{justify-content:flex-start;gap:8px 25px;margin:22px 0 0;font-size:14px}
+nav a{text-decoration:none;font-weight:600}
+a{color:var(--green);text-underline-offset:4px}a:hover{text-decoration:underline}
+section{padding:48px 0 52px;border-bottom:1px solid var(--line)}
+.eyebrow,.cap{color:var(--green);font-size:14px;font-weight:650;letter-spacing:.04em}
+h1,h2,h3{line-height:1.35;margin:10px 0 16px;letter-spacing:-.025em}
+h1{font-size:clamp(31px,5.4vw,50px)}h2{font-size:clamp(26px,4vw,34px)}h3{font-size:19px;margin:26px 0 7px}
+p{margin:7px 0 14px}.lead{font-size:18px;color:var(--muted)}
+code,pre{font: .95em/1.65 ui-monospace,Consolas,monospace}
+code{background:#e9ece6;border-radius:4px;padding:2px 4px}
+pre{white-space:pre-wrap;margin:10px 0 0;overflow-wrap:anywhere}
+.block{margin:16px 0;padding:16px 22px 19px;background:var(--mint);border-radius:10px;break-inside:avoid}
+.block p{margin:8px 0 0}.term{background:#1c322e;color:#fafaf6}.term .cap{color:#b6e3cf}
+button{border:1px solid currentColor;padding:4px 12px;border-radius:6px;cursor:pointer;background:none;color:inherit;font:inherit;letter-spacing:0}
+button:hover{background:#ffffff39}button:focus-visible{outline:3px solid #dfa44f}
+.note,footer{font-size:14px;color:var(--muted)}
+dl{margin:14px 0}dl>div{display:grid;grid-template-columns:210px 1fr;gap:12px;border-top:1px solid var(--line);padding:12px 0;break-inside:avoid}dt{font-weight:650}dd{margin:0}
+footer{padding:24px 0 56px}strong{font-weight:650}
+@media(max-width:630px){nav{display:grid;grid-template-columns:1fr 1fr}section{padding:30px 0}dl>div{grid-template-columns:1fr;gap:4px}.block{padding:14px}.cap{gap:5px}nav{gap:9px 15px}.lead{font-size:16px}header strong{font-size:18px}header small{font-size:11px}}
+@media print{@page{size:A4;margin:16mm 17mm}body{font-size:11pt;background:white;line-height:1.56;print-color-adjust:exact;-webkit-print-color-adjust:exact}header,main,footer{width:100%}header{padding:8px 0}button,nav,footer{display:none}section{padding:10px 0;border:0}section+section{break-before:page}h1{font-size:28pt}h2{font-size:22pt}h3{margin-top:17px;font-size:13pt}.block{padding:12px 16px;margin:12px 0}dl>div{padding:8px 0}p{margin:5px 0 10px}}
+</style>
+<header id="top"><strong>Logo Design &nbsp; / &nbsp; Codex</strong><small>0.1.0-beta.1</small></header>
+<main>
+<nav aria-label="使用指南"><a href="#start">01　免安装试用</a><a href="#install">02　长期安装</a><a href="#use">03　设计与改稿</a><a href="#help">04　排错与反馈</a></nav>
+<section id="start">
+<div class="eyebrow">01　快速开始</div>
+<h1>用品牌名试做第一稿</h1>
+<p class="lead">让 Codex 构思几种画法，挑一款给你看。左边看图形怎么构成，右边看成品，再拿独立的矢量文件去试用。</p>
+<h3>1　准备电脑</h3>
+<p>需要能打开本地项目、读写文件和执行命令的 Codex，以及 <a href="https://nodejs.org/en/download">Node.js 18 或更新版本</a>。建议选当前 LTS。安装 Node.js 后重新打开 Codex。第一次只需这两项，PNG 支持可稍后再配。</p>
+<h3>2　完整解压收到的 ZIP</h3>
+<p>确认来自可信发送者后，在 Codex 打开能同时看到 <code>setup.cjs</code>、<code>START.html</code> 和 <code>logo-design</code> 的那层文件夹。只想试一次可以跳过长期安装。</p>
+<h3>3　把这段话发给 Codex</h3>
+<div class="block"><div class="cap">对话框 · 替换「」内的名称</div><p>请先运行 node setup.cjs check。SVG 自检通过后，按当前目录的 logo-design/SKILL.md 为「早八面包」设计 Logo。不给参考图，不看旧稿。你来选方向，只展示一款，先看左侧几何构造、右侧成品，再给我放大构造图和独立 SVG。没有 PNG 支持就只交 SVG。</p></div>
+<p>遇到权限提示时，核对要执行的命令和目标文件夹。自检显示“仅 SVG”仍能继续。如果没通过，请看<a href="#help">排错指南</a>。</p>
+<h3>4　先看图，再看解释</h3>
+<p>试着说出第一眼认出的形状，缩小看看还认得吗？作品默认在当前项目的 <code>logo-output</code> 下，每轮单独保存。想清理解压包时，记得先移走作品。</p>
+<p class="note">网页指南可以离线阅读。复制按钮失效时可直接选中文字。技能由 Codex 执行，直接双击脚本不会生成 Logo。</p>
+</section>
+<section id="install">
+<div class="eyebrow">02　跨项目使用 · 可选</div>
+<h2>安装到你的个人技能目录</h2>
+<p>只选一种安装方式。推荐个人安装，适合经常在不同项目里做图的用户。只在一个团队项目使用时，可以选择本页下方的项目安装。</p>
+<h3>个人安装</h3>
+<p>在包含 <code>setup.cjs</code> 的文件夹打开终端。macOS 可在终端输入 <code>cd</code> 加一个空格，把文件夹拖进去后回车。Windows 可在文件夹空白处右键选择“在终端中打开”。逐行运行，若提示未通过，请先停下排错。</p>
+<div class="block term"><div class="cap">终端 · 第一步检查解压包</div><pre>node setup.cjs check</pre></div>
+<div class="block term"><div class="cap">终端 · 第二步复制技能</div><pre>node setup.cjs install</pre></div>
+<div class="block term"><div class="cap">终端 · 第三步核对安装结果</div><pre>node setup.cjs verify</pre></div>
+<p>安装器把清单内的技能文件复制到个人主目录下的 <code>.agents/skills/logo-design</code>。它会检查文件是否与本版清单一致，发现同名版本会停止。请保留解压包，今后可在这里重新执行 verify。</p>
+<p>在 Codex 打开要做图的项目，输入 <code>$logo-design</code> 选择技能，再补上品牌名。还看不到时重启 Codex。<a href="https://developers.openai.com/codex/skills/">查看 Codex 官方技能说明</a>。</p>
+<h3>仅当前项目</h3>
+<p>先运行 check。确认目标不存在，再把解压包内的整个 <code>logo-design</code> 文件夹复制到项目根目录的 <code>.agents/skills/</code> 下。检查路径为 <code>.agents/skills/logo-design/SKILL.md</code>。verify 只检查个人安装。</p>
+<h3>更新、回退或卸载</h3>
+<p>先把自己安装的 <code>logo-design</code> 文件夹移到所有技能目录之外备份，保留作品与个人修改。卸载到此即可。更新时从新包重新安装，需要回退就移走新版本并放回备份。重新打开 Codex，确认只保留一份同名技能。</p>
+</section>
+<section id="use">
+<div class="eyebrow">03　实际使用</div>
+<h2>给一个方向，或者让它自己选</h2>
+<p>下面的句子发在 Codex 对话框里。免安装时把开头的 <code>$logo-design</code> 换成“请按当前目录的 logo-design/SKILL.md”。改稿时留在同一段对话里。</p>
+<div class="block"><div class="cap">只给名字 · 看独立构思</div><p>$logo-design 为「雨后电台」设计一个 Logo。不给参考图，也不看之前的稿子。你自己挑，只展示一版。</p></div>
+<div class="block"><div class="cap">有明确用途 · 先选方向</div><p>$logo-design 给「折页」做阅读应用头像。不要字母，不要直接画书。先给我三个轮廓明显不同的方向，等我选完再精修。</p></div>
+<div class="block"><div class="cap">继续改稿 · 指出具体问题</div><p>保留第二款的外轮廓。中间的空隙缩小后糊在一起了，请只调整这里。把原稿和修改稿并排给我看，再看圆形头像效果。</p></div>
+<div class="block"><div class="cap">确认方案 · 拿到独立文件</div><p>选刚才的修改稿。请检查几何构造是否覆盖每一个部件，交付独立 SVG、单色版、头像和设计参数。能导出 PNG 的话，再给我看 16 和 32 像素小图。</p></div>
+<h3>打开本轮作品目录</h3>
+<dl>
+<div><dt>board.svg</dt><dd>并排展板，左边是几何构造和形态拆解，右边是成品与品牌名。</dd></div>
+<div><dt>construction.svg</dt><dd>放大的构造图。圆弧看辅助圆，矩形看分块和中心，斜边看延长线。</dd></div>
+<div><dt>logo.svg · mono.svg</dt><dd>透明底主色图形与单色黑稿，不带辅助线或展板文字。</dd></div>
+<div><dt>avatar.svg · light.svg</dt><dd>品牌色底和浅底头像。可把 SVG 拖进浏览器预览。</dd></div>
+<div><dt>design.json</dt><dd>定稿参数。保留此文件，下次可明确指定它继续修改。</dd></div>
+</dl>
+<p class="note">只看方向时会停在探索稿。成稿依赖模型判断，可能需要多轮修改。未解决的误读应在交付时说明。</p>
+</section>
+<section id="help">
+<div class="eyebrow">04　遇到问题</div>
+<h2>先看自检，再决定怎么处理</h2>
+<dl>
+<div><dt>找不到 node</dt><dd>安装 <a href="https://nodejs.org/en/download">Node.js LTS</a>，重开终端和 Codex，运行 <code>node -v</code>。确认 Codex 所用环境也能执行这条命令。</dd></div>
+<div><dt>找不到 setup.cjs</dt><dd>先完整解压，再进入能看到这个文件的那层目录。只下载本指南无法安装。</dd></div>
+<div><dt>提示同名或找不到技能</dt><dd>检查项目和个人的 <code>.agents/skills</code>，以及旧版 <code>.codex/skills</code> 或自定义 CODEX_HOME 下的 skills 目录。备份移出旧版，确认文件夹没有多套一层，再重启 Codex。</dd></div>
+<div><dt>文件与本版不一致</dt><dd>使用同一个版本的安装包和安装目录做验证。保留自己的改动，重新解压可信原包，按更新步骤操作。</dd></div>
+<div><dt>文字变形或缺字</dt><dd>展板保留可编辑文字，在不同电脑上字体可能替换。选择支持中文的字体再导出，独立图形也可单独使用。</dd></div>
+</dl>
+<h3>自检显示“仅 SVG”</h3>
+<p>可直接继续使用。需要 PNG 和像素检查时，先用当前 Node.js LTS，进入实际使用的 <code>logo-design</code> 文件夹，确认能看到 SKILL.md。以下可选命令会联网，从 npm 下载 <a href="https://sharp.pixelplumbing.com/install/">sharp 和相关依赖</a>。</p>
+<div class="block term"><div class="cap">终端 · 仅在需要 PNG 时执行</div><pre>npm install --prefix . --no-save --package-lock=false sharp</pre></div>
+<p>返回解压包根目录。个人安装用 <code>node setup.cjs verify</code>，免安装用 <code>node setup.cjs check</code>。项目版可让 Codex 在实际项目中试导出 PNG。安装器不会复制可选依赖。</p>
+<h3>反馈与建议</h3>
+<p>你输入了什么？第一眼看成了什么？愿意直接用、修改后用，还是想换方向？可以用包内的 <code>feedback.txt</code> 整理反馈，并在 <a href="https://github.com/chingz0509/logo-design-skill/issues">GitHub Issues</a> 提交。遇到报错请附系统、版本和最短错误信息。</p>
+<p class="note">请用可公开的名称，先遮掉路径、客户资料和密钥。随包脚本不自动提交反馈，使用 Codex 时请遵循所在团队的数据设置。Beta 不做商标或近似标志检索，正式使用前需另行核查。</p>
+</section>
+</main>
+<footer><span>Logo Design　·　0.1.0-beta.1</span><a href="#top">回到顶部 ↑</a></footer>
+<script>
+for(const cap of document.querySelectorAll('.cap')){
+ const target=cap.nextElementSibling, button=document.createElement('button')
+ button.textContent='复制'
+ button.setAttribute('aria-label','复制'+cap.textContent)
+ button.onclick=async()=>{
+  try{await navigator.clipboard.writeText(target.textContent);button.textContent='已复制'}
+  catch{const range=document.createRange();range.selectNodeContents(target);const sel=getSelection();sel.removeAllRanges();sel.addRange(range);button.textContent='请手动复制'}
+  setTimeout(()=>button.textContent='复制',2400)
+ }
+ cap.append(button)
+}
+</script>
+</html>
