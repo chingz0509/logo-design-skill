@@ -29,12 +29,16 @@ async function check(root) {
   const script = name => require(path.join(root, 'scripts', name + '.cjs'))
   const { assets } = script('render')
   // An in-memory compatibility test, never used as a drawing template.
-  const sample = { name:'自检', size:40, ink:'#24262A', paper:'#FFFCF4', parts:[{
+  const sample = { name:'自检', size:40, caption:'圆与方。', parts:[{
     contours:[{circle:[11,20,7]},[[22,14],[32,14],[32,24],[22,24]]], stages:[0,0]
   }] }
   const views = assets(sample)
   assert.match(views.board, /data-geometry="rectangles"/)
   assert.match(views.construction, /<circle /)
+  assert.match(views.board, /#F3F0E7/)
+  assert.match(views.board, /#494635/)
+  assert.match(views.construction, /圆与方。/)
+  assert.doesNotMatch(script('plate').prints(sample).print, /<text|data-geometry=/)
   assert.doesNotMatch(views.logo, /data-geometry|<mask/)
   console.log('通过  ' + entries.length + ' 个技能文件、SVG 展板、构造图和独立标志')
   let sharp

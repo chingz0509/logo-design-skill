@@ -29,4 +29,8 @@ function readSpec(file) {
   }
 }
 
-module.exports = { sharpForPNG, readSpec }
+function withPalette(spec) {
+  return { ink: '#494635', paper: '#F3F0E7', ...spec }
+}
+
+module.exports = { sharpForPNG, readSpec, withPalette }

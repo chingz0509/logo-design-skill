@@ -1,6 +1,6 @@
-# Logo Design · 0.1.0-beta.1
+# Logo Design · 0.1.0-beta.2
 
-用 Codex 从品牌名设计标志，默认并排展示几何构造与成品。双击解压目录中的 **START.html** 阅读完整的中文安装、使用和排错教程。网页可离线阅读，设计时需要能读写本地项目并运行命令的 Codex 和 [Node.js](https://nodejs.org/en/download) 18+，建议用当前 LTS。
+用 Codex 从品牌名设计标志，默认使用暖米白纸色与深橄榄灰。左页展示几何构造和设计说明，右页只展示标志。双击解压目录中的 **START.html** 阅读完整的中文安装、使用和排错教程。网页可离线阅读，设计时需要能读写本地项目并运行命令的 Codex 和 [Node.js](https://nodejs.org/en/download) 18+，建议用当前 LTS。
 
 ## 直接试一次
 

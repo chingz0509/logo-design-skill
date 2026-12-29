@@ -1,4 +1,4 @@
-Logo Design · 0.1.0-beta.1 试用反馈
+Logo Design · 0.1.0-beta.2 试用反馈
 
 可以只答带 ★ 的三题。公开提交前请确认不含私人信息。
 https://github.com/chingz0509/logo-design-skill/issues

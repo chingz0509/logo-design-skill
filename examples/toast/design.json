@@ -1,7 +1,7 @@
 {
   "name": "早八面包",
-  "ink": "#57231F",
-  "paper": "#FFCA50",
+  "ink": "#494635",
+  "paper": "#F3F0E7",
   "size": 100,
   "grid": 10,
   "offset": [
@@ -156,5 +156,7 @@
       ]
     }
   ],
-  "accent": "#FFF3DB"
+  "caption": "吐司斜戴着一副墨镜。左边镜片上，映着两道晨光。",
+  "plateSpan": 450,
+  "folio": 1
 }
