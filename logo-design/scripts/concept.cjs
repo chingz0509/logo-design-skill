@@ -17,6 +17,9 @@ function start(dir, name) {
   assert(filled(name), 'Supply the actual brand name')
   const plan = {
     name:name.trim(), reading:'', avoid:'', mood:'', motion:'', expression:'',
+    facts:[], assumptions:[], audience:'', uses:[],
+    research:{peers:[], conventions:[], keep:'', avoid:'', limitations:''},
+    longlist:[],
     ideas:Array.from({length:3}, () => ({family:'', intent:'', operation:'', ifGeneric:''}))
   }
   fs.mkdirSync(path.dirname(path.resolve(dir)),{recursive:true})
@@ -30,6 +33,21 @@ function validate(plan, specs) {
   assert([plan.mood,plan.motion,plan.expression].every(filled),'Set mood, motion and expression before review')
   assert(specs.length >= 2 && specs.length <= 9 && plan.ideas.length === specs.length,
     'Draw each idea once, with 2–9 distinct constructions')
+  // A short or legacy brief can go directly to drawings. Keep discarded ideas out of the jury.
+  if (plan.longlist?.length) {
+    const seen=new Set(), selected=new Set()
+    for (const row of plan.longlist) {
+      assert(filled(row.concept) && filled(row.reason), 'Describe the idea and selection reason')
+      const text=row.concept.normalize().replace(/\s+/g,'').toLowerCase()
+      assert(!seen.has(text),'Merge repeated concepts')
+      seen.add(text)
+      if (row.family) {
+        assert(!selected.has(row.family),'Shortlist each family only once')
+        selected.add(row.family)
+      }
+    }
+    assert.deepEqual(selected,new Set(plan.ideas.map(i=>i.family)),'Match shortlisted concepts to drawn families')
+  }
   const used = new Set(), actions = new Set()
   for(const s of specs) {
     assert(s.name === plan.name, 'Name does not match brief')

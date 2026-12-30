@@ -1,4 +1,4 @@
 interface:
   display_name: "Logo Design 标志设计"
-  short_description: "从品牌名构思不同方向，对比第一印象与实际尺寸，交付几何构造图和矢量标志"
-  default_prompt: "请用 $logo-design 只根据我给出的品牌名设计标志，独立构思和筛选后，先展示左侧几何构造、右侧成品的并排展板，再展示放大构造图。"
+  short_description: "从品牌名设计标志，比较造型与配色，导出几何制图和矢量文件"
+  default_prompt: "请用 $logo-design 根据品牌名设计标志，先并排展示几何制图和成品，再放大构造图。"

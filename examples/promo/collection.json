@@ -1,0 +1,323 @@
+{
+  "columns": 3,
+  "gap": 6,
+  "cover": {
+    "eyebrow": "LOGO DESIGN SKILL",
+    "title": [
+      "8 个品牌",
+      "8 种性格"
+    ],
+    "lines": [
+      "给 Codex 一个名字",
+      "从三个方向选出你的标志"
+    ],
+    "background": "#222320",
+    "ink": "#FFF5DD",
+    "accent": "#FFD165"
+  },
+  "items": [
+    {
+      "design": "../toast/design.json",
+      "tag": "早餐店",
+      "note": "墨镜一戴，早八也自在。",
+      "options": [
+        {
+          "label": "烤黄油",
+          "background": "#FFD165",
+          "text": "#60301C",
+          "colors": [
+            "#60301C",
+            "#BC4B19"
+          ]
+        },
+        {
+          "label": "可可奶油",
+          "background": "#76381D",
+          "text": "#FFEAB8",
+          "colors": [
+            "#FFEAB8",
+            "#FFB938"
+          ]
+        },
+        {
+          "label": "晨间纸袋",
+          "background": "#FFF0CB",
+          "text": "#73311C",
+          "colors": [
+            "#BB471C",
+            "#75311D"
+          ]
+        }
+      ],
+      "pick": 1
+    },
+    {
+      "design": "../night/design.json",
+      "tag": "航海俱乐部",
+      "note": "一弯新月，托起两片帆。",
+      "options": [
+        {
+          "label": "暮色",
+          "background": "#354571",
+          "text": "#FFF0D2",
+          "colors": [
+            "#FFAD77",
+            "#FEF3DD",
+            "#FCF1DE",
+            "#FFCA81"
+          ]
+        },
+        {
+          "label": "清晨",
+          "background": "#C1DFEF",
+          "text": "#153555",
+          "colors": [
+            "#163D69",
+            "#163D69",
+            "#3C7398",
+            "#A54815"
+          ]
+        },
+        {
+          "label": "夜海",
+          "background": "#11254A",
+          "text": "#F9EED1",
+          "colors": [
+            "#F7ECCC",
+            "#FFFAED",
+            "#7EBDD2",
+            "#FFCA58"
+          ]
+        }
+      ],
+      "pick": 3
+    },
+    {
+      "design": "../fm/design.json",
+      "tag": "播客",
+      "note": "一片叶子当天线，三格果肉调音量。",
+      "options": [
+        {
+          "label": "果园",
+          "background": "#FFE9BD",
+          "text": "#104835",
+          "colors": [
+            "#EE5108",
+            "#005A3E"
+          ]
+        },
+        {
+          "label": "青叶",
+          "background": "#064836",
+          "text": "#FEF3D4",
+          "colors": [
+            "#FF8626",
+            "#B9DC72"
+          ]
+        },
+        {
+          "label": "果汽",
+          "background": "#FF8725",
+          "text": "#222D1A",
+          "colors": [
+            "#174630",
+            "#174630"
+          ]
+        }
+      ],
+      "pick": 1
+    },
+    {
+      "design": "../wind/design.json",
+      "tag": "跑步社群",
+      "note": "耳朵向后，脚步向前。",
+      "options": [
+        {
+          "label": "薄荷",
+          "background": "#B8D8C3",
+          "text": "#163A31",
+          "colors": [
+            "#163A31",
+            "#163A31"
+          ]
+        },
+        {
+          "label": "晴空",
+          "background": "#AED4EF",
+          "text": "#16375D",
+          "colors": [
+            "#16375D",
+            "#16375D"
+          ]
+        },
+        {
+          "label": "暖白",
+          "background": "#FFF1D7",
+          "text": "#29252B",
+          "colors": [
+            "#B43620",
+            "#B43620"
+          ]
+        }
+      ],
+      "pick": 1
+    },
+    {
+      "design": "../blossom/design.json",
+      "tag": "文具店",
+      "note": "笔尖藏在花瓣之间。",
+      "options": [
+        {
+          "label": "樱桃笺",
+          "background": "#FFBDCA",
+          "text": "#831839",
+          "colors": [
+            "#97143E"
+          ]
+        },
+        {
+          "label": "莓果墨",
+          "background": "#891534",
+          "text": "#FFDADE",
+          "colors": [
+            "#FFBCCE"
+          ]
+        },
+        {
+          "label": "压花纸",
+          "background": "#FFF0E7",
+          "text": "#8D163D",
+          "colors": [
+            "#C8325B"
+          ]
+        }
+      ],
+      "pick": 3
+    },
+    {
+      "design": "../weave/design.json",
+      "tag": "织物工作室",
+      "note": "四条折带，交织成一枚菱形。",
+      "options": [
+        {
+          "label": "靛染",
+          "background": "#213C59",
+          "text": "#FAF6DE",
+          "colors": [
+            "#CFE5E1",
+            "#CFE5E1",
+            "#CFE5E1",
+            "#CFE5E1",
+            "#F7B767",
+            "#F7B767",
+            "#F7B767",
+            "#F7B767"
+          ]
+        },
+        {
+          "label": "孔雀绿",
+          "background": "#005B50",
+          "text": "#FFF1D4",
+          "colors": [
+            "#F8EED7",
+            "#F8EED7",
+            "#F8EED7",
+            "#F8EED7",
+            "#FF9769",
+            "#FF9769",
+            "#FF9769",
+            "#FF9769"
+          ]
+        },
+        {
+          "label": "亚麻",
+          "background": "#F7EDDA",
+          "text": "#124B42",
+          "colors": [
+            "#0B5B50",
+            "#0B5B50",
+            "#0B5B50",
+            "#0B5B50",
+            "#C74D2A",
+            "#C74D2A",
+            "#C74D2A",
+            "#C74D2A"
+          ]
+        }
+      ],
+      "pick": 2
+    },
+    {
+      "design": "../cat/design.json",
+      "tag": "宠物店",
+      "note": "尾尖一卷，目光就跟着走。",
+      "options": [
+        {
+          "label": "肉垫",
+          "background": "#FF8F73",
+          "text": "#49231E",
+          "colors": [
+            "#522720",
+            "#522720"
+          ]
+        },
+        {
+          "label": "可可",
+          "background": "#5D2D25",
+          "text": "#FFDEC0",
+          "colors": [
+            "#FFCEA0",
+            "#FF8770"
+          ]
+        },
+        {
+          "label": "杏仁糖",
+          "background": "#FFD1A4",
+          "text": "#59271F",
+          "colors": [
+            "#59271F",
+            "#A52B1B"
+          ]
+        }
+      ],
+      "pick": 3
+    },
+    {
+      "design": "../han/design.json",
+      "tag": "设计工作室",
+      "note": "转个角度，跳出字框。",
+      "options": [
+        {
+          "label": "出界",
+          "background": "#FF4147",
+          "text": "#240F1A",
+          "colors": [
+            "#260F1D",
+            "#FFF9DD"
+          ]
+        },
+        {
+          "label": "铅字",
+          "background": "#F0EEE5",
+          "text": "#181820",
+          "colors": [
+            "#181820",
+            "#F33B43"
+          ]
+        },
+        {
+          "label": "朱印",
+          "background": "#201E29",
+          "text": "#FFF3DC",
+          "colors": [
+            "#FFF3DC",
+            "#FF525D"
+          ]
+        }
+      ],
+      "pick": 3
+    }
+  ],
+  "gutter": "#FFFBF1",
+  "markScale": 0.85
+}
